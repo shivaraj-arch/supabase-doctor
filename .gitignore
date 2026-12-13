@@ -1,0 +1,5 @@
+node_modules/
+report*.json
+.env*
+supabase/.temp/
+.DS_Store

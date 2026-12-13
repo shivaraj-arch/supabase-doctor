@@ -1,0 +1,4 @@
+# Only the doctor function's settings are needed here. It authenticates with its own encrypted session,
+# so the platform JWT check is off (the OAuth redirect from Supabase carries no Supabase JWT).
+[functions.doctor]
+verify_jwt = false

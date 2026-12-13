@@ -1,0 +1,27 @@
+{
+  "name": "supabase-doctor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only health, cost and security check-up for Supabase projects.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shivaraj-arch/supabase-doctor.git"
+  },
+  "keywords": [
+    "supabase",
+    "postgres",
+    "security",
+    "rls",
+    "audit",
+    "oauth"
+  ],
+  "scripts": {
+    "doctor": "node bin/doctor-local.ts",
+    "test": "node --test test/*.test.ts"
+  },
+  "engines": {
+    "node": ">=23.6"
+  }
+}
